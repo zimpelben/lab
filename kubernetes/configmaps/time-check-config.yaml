@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: time-check-config
+  namespace: sandbox
+data:
+  TIME_FREQ: "9"
